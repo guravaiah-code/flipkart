@@ -1,0 +1,174 @@
+.div1 {
+    margin: -10px;
+    width: 100vmax;
+    height: 100px;
+    background-color: turquoise;
+}
+
+.port {
+    font-size: 75px;
+    padding-left: 20px;
+
+
+
+
+}
+
+.nav-links {
+    width: 70%;
+    height: 100px;
+    /* background-color:red; */
+    margin-top: -85px;
+    margin-left: 25%;
+    display: flex;
+    justify-content: space-between;
+
+
+
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: end;
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: end;
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+}
+
+.skills {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: end;
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+}
+
+.projects {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: end;
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: end;
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+}
+
+
+#div2 {
+    width: 100vw;
+    height: 85vh;
+    margin-top: 10px;
+    background-color: teal;
+    margin-left: -10px;
+    display: flex;
+    align-items: center;
+}
+
+.left {
+    padding-left: 10%;
+    font-size: 30px;
+    text-shadow: 5px 5px black;
+    color: white;
+}
+
+#button1 {
+    background-color: red;
+    margin-left: 1%;
+    margin-top: 10px;
+    font-size: 30px;
+    width: 70%;
+    height: 90px;
+    border-radius: 10px;
+    border: solid 2px black;
+
+
+}
+
+.right {
+    margin-left: 25%;
+    font-size: 35px;
+    text-shadow: 2px 2px white;
+    background-color: pink;
+}
+
+#div3 {
+    width: 100vw;
+    height: 30vh;
+    margin-top: 10px;
+    background-color: teal;
+    margin-left: -8px;
+}
+
+.heading3 {
+    padding-left: 42%;
+    font-size: 35px;
+}
+
+.p1 {
+    margin-left: 10%;
+    width: 70vw;
+    height: 15vh;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+
+}
+
+#div4 {
+    width: 100vw;
+    height: 60vh;
+    background-color: teal;
+    margin-left: -10px;
+}
+
+h1 {
+
+    padding-left: 42%;
+    font-size:40px ;
+}
+
+.skills-box {
+    margin-top: -130px;
+    width: 100vw;
+    height: 90vh;
+    display: flex;
+    justify-content: space-around;
+}
+.skill-card{
+
+    width: 15%;
+    height: 95%;
+    text-align: center;
+    align-content: space-around;
+
+}
+.logo{
+
+
+    width: 200px;
+    height: 220px;
+}
